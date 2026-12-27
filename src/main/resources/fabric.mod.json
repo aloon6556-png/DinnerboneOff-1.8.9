@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "dinnerboneoff",
+  "version": "${version}",
+  "name": "Dinnerbone Off",
+  "description": "Stops mobs and players named Dinnerbone or Grumm from rendering upside down.",
+  "environment": "client",
+  "mixins": ["dinnerboneoff.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18",
+    "minecraft": "1.8.9"
+  }
+}
